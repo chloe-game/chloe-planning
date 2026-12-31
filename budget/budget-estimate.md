@@ -1,5 +1,24 @@
 # CHLOE Budget Estimation
 
+**Historical production scenario, not an approved POC budget.** The earlier
+working estimate and this later table cover different software and hardware
+assumptions. They are alternatives, not cumulative costs. The historical
+31-person scenario excludes salaries. Keep the source totals below for
+comparison; do not use them to authorize spending.
+
+> **Review comment:** Recheck license eligibility, seat counts, recurring
+> versus one-time costs, taxes, support terms and asset redistribution
+> rights before quoting. Old enterprise agreements do not establish rights
+> for this project. Price staff time, accessibility testing, QA, build
+> hardware, storage and LFS transfer separately. No cloud workload, VR
+> platform, new stock purchase or full studio staff is a POC prerequisite.
+
+For the [first milestone](../roadmap/poc.md), assign responsibilities for
+Unity engineering, lesson design, AWS accuracy and playtest facilitation.
+One person may cover several roles. Re-estimate after a working loop:
+record hours, observed hardware constraints, rights gaps and any recurring
+expense with a date, owner and cost ceiling.
+
 | Role                         | Software               | Cost   | Hardware              | Cost   | Notes                                                                                             |
 | ---------------------------- | ---------------------- | ------ | --------------------- | ------ | ------------------------------------------------------------------------------------------------- |
 | Product Manager              | Unity License (Annual) | $1,800 | PC (Custom)           | $4,000 | Leads PM, GDM, AD, SDM, LXD, QAM, CM.                                                             |

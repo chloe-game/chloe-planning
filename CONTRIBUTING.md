@@ -29,14 +29,14 @@ have a skill you think will help, we'd love to see it!
 #### Create a New Issue
 
 If you spot a problem, have a question, etc., please check for an
-[existing issue](https://github.com/chloe-game/chloe-docs/issues) first. If you
+[existing issue](https://github.com/chloe-game/chloe-planning/issues) first. If you
 don't see one, feel free to
-[open an issue](https://github.com/chloe-game/chloe-docs/issues/new)!
+[open an issue](https://github.com/chloe-game/chloe-planning/issues/new)!
 
 #### Solve an Issue
 
 Scan through our
-[existing issues](https://github.com/chloe-game/chloe-docs/issues) to find one
+[existing issues](https://github.com/chloe-game/chloe-planning/issues) to find one
 that interests you. You can narrow down the search using `labels` as filters. As
 a general rule, if an issue isn't assigned to someone, nobody is working on it
 yet.

@@ -1,11 +1,19 @@
-# Feature Planning
+# Historical feature inventory
 
-For now, these items will be listed here. Eventually they will be moved to a
-project board for tracking.
+These user stories preserve earlier priority and complexity estimates.
+**“Critical,” “must have” and “already in POC” are historical labels, not
+verified status.** The [current work order](poc.md) takes precedence. See
+[source decisions](decisions.md) for omissions, alternatives and rejected
+ideas. Check the Unity project before assigning an item.
 
 ## Must Haves
 
 ### Optimization
+
+> **Review comment:** The example workstation below is not a support
+> matrix. Profile an actual desktop player on representative hardware.
+> Record frame time, resolution, memory and cold start before investing
+> in speculative optimization or setting minimum specifications.
 
 - Performance Optimization
 
@@ -210,7 +218,7 @@ project board for tracking.
   - **User Story:** As a player, I have access to a number of levels that follow
     a coherent story.
   - Requires further breakdown into individual levels and their components.
-    Would cover the five Well-Architected Pillars. Outline what levels are used
+    Cover all six Well-Architected pillars. Outline what levels are used
     for onboarding/tutorials and how that is scaffolded across the story.
 - Bosses
 
@@ -272,7 +280,7 @@ project board for tracking.
     initial release, but the functionality must exist. Need to investigate the
     complexity of doing with a standalone launcher and/or Steam and similar
     clients.
-- Functionalty Updates
+- Functionality Updates
   - **Priority:** High
   - **Complexity:** Medium
   - **User Story:** As a player, I am able to receive functionality updates
@@ -538,6 +546,11 @@ project board for tracking.
 
 ## Simulation Mode
 
+> **Review comment:** Reading local AWS files and choosing a previously used
+> account at launch are not safe defaults for a learning tool. None of the
+> account or sync proposals below are POC tasks. Separate an offline sandbox
+> from any future, explicitly authorized read-only viewer.
+
 - Simulation Mode
   - **Priority:** Critical
   - **Complexity:** High
@@ -551,23 +564,22 @@ project board for tracking.
   - **Complexity:** Low
   - **User Story:** As a player, I am prompted to set an AWS profile when
     launching Simulation Mode.
-  - Initially this will be set to the previous value (if the player used
-    Simlation Mode in the past). The player can choose the preselected profile,
-    select another, or disable the integration.
+  - **Review comment:** Do not preselect the previous account. A new session
+    must start offline; any future connection needs deliberate consent.
 - AWS Profile - Single Account
   - **Priority:** Critical
   - **Complexity:** Low
   - **User Story:** As a player, I can choose one of the AWS CLI profiles
     configured on my computer to connect to the game.
-  - Already in POC. Game needs to read the AWS CLI credential files and provide
-    the list back to the user.
+  - Historical experiment only. Local profile discovery is disabled in
+    the bootstrap. It is not an account integration for the lesson.
 - AWS Profile - Disabled
   - **Priority:** Critical
   - **Complexity:** Low
   - **User Story:** As a player, I can choose to disable AWS integration with
     the game.
-  - Already in POC. If the client is disabled, all CRUD requests for AWS
-    resources are simply not sent to the AWS endpoints.
+  - Verify that the lesson uses only local state. A disabled menu control
+    alone is not evidence that no external requests occur.
 - Menu - Exit to Main Menu
   - **Priority:** Low
   - **Complexity:** Low
@@ -1202,6 +1214,10 @@ List is not definitive yet. Will depend on the story/level outline.
 
 ## Metrics and Data Collection
 
+> **Review comment:** Do not build the proposed warehouse or collect account
+> usage for an early playtest. A consented observation and transfer question
+> give more direct evidence of learning. See the [protocol](../playtest.md).
+
 - Data Aggregation Service
   - **Priority:** High
   - **Complexity:** Medium
@@ -1620,6 +1636,10 @@ List is not definitive yet. Will depend on the story/level outline.
     for the lowest possible cost.
 
 ## Virtual Reality
+
+> **Review comment:** These experiments require separate comfort, access,
+> hardware, performance and supervision plans. Do not require a headset,
+> standing play or special equipment for the desktop lesson.
 
 - Player - Open/Close Menu
   - **Priority:** Medium
